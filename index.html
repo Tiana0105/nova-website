@@ -286,6 +286,8 @@
       overflow: hidden;
       background: #14151a;
       flex-shrink: 0;
+      opacity: 0.65;
+      transition: opacity 0.28s ease;
       box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
     }
 
@@ -302,10 +304,11 @@
       aspect-ratio: 0.68 / 1;
       cursor: ew-resize;
       border: 1.5px solid rgba(255, 255, 255, 0.06);
-      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+      transition: opacity 0.28s ease, border-color 0.25s ease, box-shadow 0.25s ease;
     }
 
     .wf-card.is-ba:hover {
+      opacity: 0.94;
       border-color: rgba(96, 165, 250, 0.9);
       box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.28), 0 18px 44px rgba(0, 0, 0, 0.65);
       z-index: 6;
@@ -372,7 +375,7 @@
       pointer-events: none;
       z-index: 8;
       background:
-        linear-gradient(180deg, rgba(8, 9, 12, 0.42) 0%, transparent 16%, transparent 82%, rgba(8, 9, 12, 0.65) 100%);
+        linear-gradient(180deg, rgba(8, 9, 12, 0.22) 0%, transparent 12%, transparent 84%, rgba(8, 9, 12, 0.48) 100%);
     }
 
     /* Hero Center Overlay: Title + Liquid-Glass Prompt Box */
@@ -395,7 +398,7 @@
       line-height: 1.04;
       letter-spacing: -0.035em;
       color: #ffffff;
-      text-shadow: 0 12px 44px rgba(0, 0, 0, 0.65), 0 2px 12px rgba(0, 0, 0, 0.5);
+      text-shadow: none;
       margin-bottom: 36px;
       user-select: none;
       -webkit-user-select: none;
@@ -406,7 +409,7 @@
     }
 
     .hero-headline:hover {
-      text-shadow: 0 0 28px rgba(186, 220, 255, 0.72), 0 0 64px rgba(120, 175, 255, 0.45), 0 12px 44px rgba(0, 0, 0, 0.65);
+      text-shadow: 0 0 28px rgba(186, 220, 255, 0.72), 0 0 64px rgba(120, 175, 255, 0.45);
       transform: scale(1.015);
     }
 
